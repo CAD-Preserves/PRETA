@@ -1,0 +1,29 @@
+{
+  "inspected_at_utc": "2026-11-19T17:25:49Z",
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_preta_macro_zones.png",
+      "approved": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected both equal-area Lambert Azimuthal panels comparing the six Pre-Columbian hydrological basins including the dedicated Bolivian Highlands coral-red domain (Panel A, 10000BC-1595AD) against the four post-independence national domains (Panel B: Brazil 27 UFs, Bolivia 9 departments, Paraguay 18 admin-1 units, Guianas 21 admin-1 units) with crisp legends and zero border clipping."
+    },
+    {
+      "file": "fig2_preta_terra_preta_kriging.png",
+      "approved": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A (equal-area kriged Terra Preta ADE anthropogenic soil intensity surface in magma_r with Natural Earth rivers and C1 cosine elevation taper restricting ADE strictly to lowland Amazonia <1.250 m with zero high-Andean bleed) alongside Panel B showing the calibrated Matern nu=3/2 semivariogram (tau1=1,52, tau2=2,77)."
+    },
+    {
+      "file": "fig3_preta_long_run_trajectories.png",
+      "approved": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A (Pre-Columbian Holocene expansion across all six macro-basins including Bolivian Highlands reaching 1,41M by 1500AD alongside Western Amazon & Peru Sierra at 6,24M, Eastern Amazon at 1,56M, Southern Brazil at 1,20M, North-Eastern Brazil at 940k and Guianas at 204k) and Panel B (logarithmic post-independence national trajectories 1811-2026AD for Brazil, Bolivia, Paraguay and Three Guianas)."
+    }
+  ]
+}

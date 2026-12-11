@@ -1,0 +1,22 @@
+{
+  "inspected_at_utc": "2026-11-19T17:25:49Z",
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_brazil_after_independence_spatial.png",
+      "approved": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected equal-area vector map of all 27 Brazilian Federative Units with all 5.952 IBGE census municipalities and districts plotted cleanly (8,55M km2) and crisp metropolitan callouts for Manaus, Fortaleza, Salvador, Brasilia, Belo Horizonte, Rio de Janeiro and Sao Paulo."
+    },
+    {
+      "file": "fig2_brazil_after_independence_trajectory.png",
+      "approved": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A showing smooth national growth from 4,55M in 1822AD to 213M in 2026AD with spacious non-overlapping 50-year X-axis ticks (1850AD-2000AD), paired with Panel B ranking Brazil top 10 cities led by Sao Paulo (13,82M), Rio de Janeiro (7,27M), Brasilia (2,98M) and Belo Horizonte (2,96M)."
+    }
+  ]
+}

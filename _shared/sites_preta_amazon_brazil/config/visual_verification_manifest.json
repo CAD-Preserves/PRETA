@@ -1,0 +1,39 @@
+{
+  "domain": "sites_preta_amazon_brazil",
+  "verified_by": "visual_auditor_agent",
+  "verified_at_utc": "2026-12-05T10:43:09Z",
+  "inspected_sheets": [
+    {
+      "file": "06_velkscala_preta_verification.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Observed 6-panel Round 3 verification sheet (3000BC-1900AD): all epochs now show continuous 5-arcminute fluvial, coastal, and Andean gradients without 1-degree grid punch-holes in 3000BC or interior black dropouts in 1750AD/1900AD; BolHi/Lo spans 0.82x-1.23x, TP/E-SBrz shifts smoothly from 2.52x-3.17x pre-contact to 0.08x in 1900AD, and cross-border continuity across Brazil, Bolivia, Peru, Paraguay, and the Guianas is clean."
+    },
+    {
+      "file": "kriged_periods_overview.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Observed 4-panel Round 3 mid-period audit: Panel A renders 5,056 dense observation catchments with full Amazonian coverage; Panel B (05_classic_amazonian_ade_expansion.png) and Panel C (popc_1000.png) trace crisp Solimoes-Amazonas, Madeira, Tapajos, Xingu, Llanos de Moxos, and Atlantic coastal corridors with zero grid holes; Panel D (Local Spatial Gradient Sharpness) stays below ~0.85 with zero glowing cliff rings."
+    },
+    {
+      "file": "population_benchmarks_overview.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Observed 4-panel Round 3 late-period audit: Panel A displays 5,056 observation catchments; Panel B (07_late_precolumbian_chiefdoms.png) and Panel C (popc_900.png) resolve continuous late pre-Columbian mainstem Amazonian v\u00e1rzea, Moxos, Andean, and coastal Tupinamba/Guarani settlement density without 1-degree lattice punch-holes; Panel D gradient sharpness remains smooth and well-behaved across the entire basin."
+    },
+    {
+      "file": "terra_preta_and_temporal_evolution_qa.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Observed 6-panel Round 3 QA sheet: Panel 1 (Terra Preta ADE Anthrosol) isolates an organic <1.250 m lowland Amazon-Moxos-Guianas basin along mainstem bluffs without straight box cuts; Panels 2-6 (8000BC-1500AD) preserve exposed 8000BC northern/Amazon-mouth palaeocoastline shelves and continuous Amazonian-Andean gradients with zero grid punch-holes or cross-border discontinuities."
+    }
+  ]
+}

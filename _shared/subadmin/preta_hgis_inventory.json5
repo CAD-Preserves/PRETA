@@ -1,0 +1,85 @@
+{
+  // Operation Viscount Project PRETA — Stage A Pass-1 & Pass-2 HGIS Inventory
+  // Compiled from OpenHistoricalMap (OHM), Werner Stangl HGIS de las Indias (1701-1808 + demografia_territorios),
+  // Alden (1963) 1776 & Veloso de Oliveira (1819) colonial captaincy censuses,
+  // IBGE Evolucao da Divisao Territorial do Brasil (1872-1991) & IBGE SIDRA (1872-2022),
+  // INSEE French Guiana, geoBoundaries (BRA, PRY, GUY ADM1/ADM2, SUR ADM1/ADM2, BOL), HDX COD-PS,
+  // PRETA historical census ledgers (Paraguay 1846-1936, British Guiana 1851-1931, Bolivia 1831-1900),
+  // Georeferenced Capitanias Hereditarias (Teixeira 1574 / Cintra 2013) & 1750 Colonial Brazil plate,
+  // plus SVEA `atlas_defacto` strictly as z = 1 outer clipping fallback where needed (zero `atlas_dejure`).
+  project: "PRETA",
+  version: "1.0",
+  bbox_wgs84: [-79.7, -33.7, -34.8, 8.6],
+  earliest_attested_year: 1500,
+  skipped_years_range: [-10000, 1400],
+  exclusion_notes: [
+    "Skip -10000..1400 AD: pre-state Holocene and Formative/Regional horizons prior to Inca Tawantinsuyu huamanis (1438 AD) and Iberian colonial captaincies/governorates (1534-1595 AD).",
+    "Pre-1945 national and colonial borders reflect contemporaneous Tordesillas (1494), Madrid (1750), San Ildefonso (1777), Acre (1903), and Chaco (1938) treaties rather than 2025 Admin-0 borders.",
+    "Unenumerated historical units carry population: null rather than synthetic placeholders."
+  ],
+  z_index_hierarchy: [
+    {
+      z: 1,
+      id: "atlas_defacto_fallback",
+      role: "LOWEST_OUTER_FALLBACK_ONLY",
+      path: "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/parsed/atlas_defacto_quipu_cache.json",
+      years: [1500, 1900]
+    },
+    {
+      z: 2,
+      id: "georeferenced_colonial_brazil_plates",
+      role: "CAPITANIAS_HEREDITARIAS_1534_1621_AND_COLONIAL_BRAZIL_1750",
+      plates: [
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/georef/parsed_plates/capitanias_cintra_1534/traced_capitanias_1600.geojson",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/georef/parsed_plates/brasil_colonial_1750/traced_brasil_1750.geojson"
+      ],
+      years: [1600, 1820]
+    },
+    {
+      z: 3,
+      id: "ohm_south_america_admin",
+      role: "INCA_HUAMANIS_AND_HISTORICAL_REPUBLICAN_POLITIES",
+      path: "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/raw_sources/ohm_sa_admin.geojson",
+      years: [1500, 2026],
+      license: "CC0 1.0"
+    },
+    {
+      z: 4,
+      id: "hgis_de_las_indias",
+      role: "SPANISH_COLONIAL_PROVINCES_AND_ENUMERATIONS_1700_1820",
+      citation: "Stangl, W. (2020-2023). HGIS de las Indias. University of Graz / Harvard Dataverse.",
+      geopackages: {
+        territories: "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/raw_sources/hgis_indias/the_geom.gpkg",
+        demografia_territorios: "histmap/1.data_raw/population_regional/QUIPU/_shared/subadmin/raw_sources/hgis_indias/demografia_territorios.gpkg"
+      },
+      years: [1700, 1820]
+    },
+    {
+      z: 5,
+      id: "ibge_evolucao_territorial_brasil",
+      role: "BRAZIL_OFFICIAL_HISTORICAL_STATE_BOUNDARIES_1872_1991",
+      citation: "IBGE / IPEA geobr Evolucao da Divisao Territorial do Brasil (1872-1991)",
+      dir: "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/raw_sources/geobr_states",
+      years: [1822, 1991]
+    },
+    {
+      z: 6,
+      id: "ibge_sidra_and_censo_1872",
+      role: "BRAZIL_ENUMERATIONS_1872_2022",
+      files: [
+        "histmap/1.data_raw/population_regional/PRETA/_shared/censuses/ingest/brazil_censo_1872.csv",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/raw_sources/ibge_sidra_1286_all.json",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/censuses/ingest/ibge_sidra_pop_2022.json"
+      ],
+      years: [1872, 2026]
+    },
+    {
+      z: 7,
+      id: "geoboundaries_and_insee_guf",
+      role: "CONTEMPORARY_ADMIN1_ADMIN2_AND_GUIANAS_RECONSTRUCTION",
+      geoboundaries_dir: "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/raw_sources/geoboundaries",
+      guf_communes: "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/raw_sources/guf_communes.geojson",
+      years: [1950, 2026]
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "schema_version": "4.0_adm123_attestation",
+  "region": "PRETA",
+  "updated_at_utc": "2026-12-07T03:44:58Z",
+  "entries": [
+    {
+      "country_or_domain": "PRETA Pre-State Indigenous Amazonia, Chaco & Guianas",
+      "year_start": -10000,
+      "year_end": 1437,
+      "max_attested_adm_level": 0,
+      "adm1_status": "unattested_pre_state",
+      "adm2_status": "unattested_pre_state",
+      "adm3_status": "unattested_pre_state",
+      "primary_sources": "Archeological and linguistic horizon boundaries only; no state cadastre",
+      "notes": "No fabricated administrative divisions emitted prior to Tawantinsuyu / colonial charters."
+    },
+    {
+      "country_or_domain": "Tawantinsuyu Eastern Andes & Antisuyu / Collasuyu Huamanis",
+      "year_start": 1438,
+      "year_end": 1533,
+      "max_attested_adm_level": 1,
+      "adm1_status": "attested_primary_hgis",
+      "adm2_status": "unattested_no_polygon_cadastre",
+      "adm3_status": "not_applicable",
+      "primary_sources": "OpenHistoricalMap Inca Huamanis; Pärssinen (1992)",
+      "notes": "Non-Inca lowland rainforest and cerrado societies remained non-state."
+    },
+    {
+      "country_or_domain": "Colonial Portuguese Brazil (Capitanias Hereditárias & 1750 Captaincies)",
+      "year_start": 1534,
+      "year_end": 1822,
+      "max_attested_adm_level": 1,
+      "adm1_status": "attested_primary_traced_plates",
+      "adm2_status": "unattested_sparse_comarcas",
+      "adm3_status": "not_applicable",
+      "primary_sources": "Teixeira (1574); Cintra (2013); Alden (1963) 1750 Captaincies Plate",
+      "notes": "Interior unadministered sertões excluded from ADM2/ADM3 fabrication."
+    },
+    {
+      "country_or_domain": "Spanish Viceroyalties of Peru, New Granada & Río de la Plata (Audiencias, Intendencias, Partidos)",
+      "year_start": 1535,
+      "year_end": 1825,
+      "max_attested_adm_level": 2,
+      "adm1_status": "attested_primary_hgis",
+      "adm2_status": "attested_partial_corregimientos_and_partidos",
+      "adm3_status": "not_applicable",
+      "primary_sources": "Werner Stangl, HGIS de las Indias (1701–1808)",
+      "notes": "Corregimientos and Partidos attested in Paraguay, Moxos, Chiquitos, Maynas, Quijos, Jaén, and Ucayali missions; unadministered frontiers omitted at ADM2."
+    },
+    {
+      "country_or_domain": "Empire & Republic of Brazil (Províncias/Estados, Municípios, Distritos)",
+      "year_start": 1822,
+      "year_end": 2026,
+      "max_attested_adm_level": 3,
+      "adm1_status": "attested_1822_2026",
+      "adm2_status": "attested_1872_2026_geobr_and_ibge",
+      "adm3_status": "attested_2010_2026_ibge_distritos",
+      "primary_sources": "IBGE Evolução Territorial / IPEA geobr (1872–1991); IBGE Malha Municipal & Malha de Distritos (2010, 2022); IPEAData & SIDRA",
+      "notes": "1822–1871 ADM2 pre-census municipal boundaries unpolygonized; 1872–1996 covered via 11 IPEA geobr census meshes; 2010–2026 covered via 10,698 IBGE Distritos (ADM3), not ADM4 subdistritos/census sectors."
+    },
+    {
+      "country_or_domain": "Lowland Bolivia (Beni, Pando, Santa Cruz)",
+      "year_start": 1826,
+      "year_end": 2026,
+      "max_attested_adm_level": 3,
+      "adm1_status": "attested_1826_2026",
+      "adm2_status": "attested_1938_2026_provincias",
+      "adm3_status": "attested_1994_2026_municipios",
+      "primary_sources": "OHM Historical Departments; INE Bolivia Censo 2001/2012/2024",
+      "notes": "91 Lowland Municipios in Beni, Pando, and Santa Cruz reside in PRETA; the remaining ~252 Andean Municipios (La Paz, Cochabamba, Potosí, Oruro, Chuquisaca, Tarija) reside in QUIPU."
+    },
+    {
+      "country_or_domain": "Paraguay (Departamentos & Distritos)",
+      "year_start": 1811,
+      "year_end": 2026,
+      "max_attested_adm_level": 2,
+      "adm1_status": "attested_1811_2026",
+      "adm2_status": "attested_1992_2026_distritos",
+      "adm3_status": "not_applicable_true_2_tier",
+      "primary_sources": "OHM Paraguay Departments (1906/1945/1973); geoBoundaries PRY; INE Paraguay (2002, 2022, 2023)",
+      "notes": "Paraguay has only two statutory polygonal tiers (Departamentos ADM1, Distritos ADM2); Compañías/Barrios are unpolygonized census localities (ADM4/5)."
+    },
+    {
+      "country_or_domain": "Guyana (Regions, Sub-regions & NDCs/Municipalities)",
+      "year_start": 1838,
+      "year_end": 2026,
+      "max_attested_adm_level": 3,
+      "adm1_status": "attested_1838_2026",
+      "adm2_status": "attested_1980_2026_subregions",
+      "adm3_status": "attested_1992_2026_ndcs",
+      "primary_sources": "OHM British Guiana Counties; geoBoundaries GUY; GADM 4.1 NDCs; BoS Guyana & HDX COD-PS 2021",
+      "notes": "10 Regions (ADM1), 27 Census Sub-regions (ADM2), and 116 NDCs/Municipalities/Hinterland Areas (ADM3)."
+    },
+    {
+      "country_or_domain": "Suriname (Districts & Ressorten)",
+      "year_start": 1668,
+      "year_end": 2026,
+      "max_attested_adm_level": 2,
+      "adm1_status": "attested_1668_2026",
+      "adm2_status": "attested_1985_2026_ressorten",
+      "adm3_status": "not_applicable_true_2_tier",
+      "primary_sources": "geoBoundaries SUR; Algemeen Bureau voor de Statistiek Suriname (2004, 2012)",
+      "notes": "Suriname is strictly a two-tier unitary republic (10 Districts ADM1, 62 Ressorten ADM2); no ADM3 jurisdiction exists."
+    },
+    {
+      "country_or_domain": "French Guiana / Guyane (Arrondissements & Communes)",
+      "year_start": 1676,
+      "year_end": 2026,
+      "max_attested_adm_level": 2,
+      "adm1_status": "attested_1676_2026",
+      "adm2_status": "attested_1969_2026_communes",
+      "adm3_status": "not_applicable_true_2_tier_within_5609",
+      "primary_sources": "INSEE France (Arrondissements et Communes de la Guyane)",
+      "notes": "Under sovereign state_id 5609 (Guyane), Arrondissements act as ADM1 and the 22 Communes as ADM2; cantons were abolished in 2015 leaving no statutory ADM3."
+    },
+    {
+      "country_or_domain": "Amazonian Peru (Amazonas, Loreto, Madre de Dios, San Martín, Ucayali)",
+      "year_start": 1832,
+      "year_end": 2026,
+      "max_attested_adm_level": 3,
+      "adm1_status": "attested_1832_2026",
+      "adm2_status": "attested_1980_2026_provincias",
+      "adm3_status": "attested_1993_2026_distritos",
+      "primary_sources": "geoBoundaries PER; GADM 4.1 PER_3; INEI Censos Nacionales (1993, 2007, 2017, 2025)",
+      "notes": "32 Amazonian Provincias (ADM2) and 231 Amazonian Distritos (ADM3); Andean/coastal Peru resides in QUIPU."
+    }
+  ]
+}

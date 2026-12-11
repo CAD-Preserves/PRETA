@@ -1,0 +1,22 @@
+{
+  "inspected_at_utc": "2026-11-19T17:25:49Z",
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_guyana_spatial.png",
+      "approved": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected equal-area vector map of the four Pre-Columbian Guiana sub-regions (n=84 sites, 453,9k km2) with clean coastal and Rupununi coverage and legible callouts for Abary (Berbice), Hertenrits, Kwatta (Tingiholo), Barbakoeba, Kourou (Sable Blanc), Sinnamary and Cayenne."
+    },
+    {
+      "file": "fig2_guyana_trajectory.png",
+      "approved": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A showing Holocene growth to 204k by 1500AD and slight 1595AD early-contact dip, paired with Panel B ranking top 10 mound and coastal sites led by Hertenrits (2,5k), Cayenne (2,2k), Kwatta (1,9k) and Kourou (1,8k) with non-truncated labels."
+    }
+  ]
+}

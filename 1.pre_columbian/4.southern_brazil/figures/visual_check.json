@@ -1,0 +1,22 @@
+{
+  "inspected_at_utc": "2026-11-19T17:25:49Z",
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_southern_brazil_spatial.png",
+      "approved": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected equal-area vector map of the six Pre-Columbian Southern Brazil hydrological regions (n=1.482 settlements, 1,92M km2) highlighting coastal sambaquis, Southern Je highlands and Guarani Parana-Uruguay corridors with callouts for Porto Seguro, Guanabara, Sao Vicente, Guaira, Foz do Iguacu, Pinhal da Serra and Sao Miguel."
+    },
+    {
+      "file": "fig2_southern_brazil_trajectory.png",
+      "approved": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A displaying smooth Holocene expansion to 1,2M in 1500AD with uncertainty band and Panel B ranking the top 10 catalogued settlements led by Guanabara (5,2k), Guaira (3,8k), Foz do Iguacu (3,4k) and Sao Vicente (3,1k) with zero text collision."
+    }
+  ]
+}

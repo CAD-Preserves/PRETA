@@ -1,0 +1,22 @@
+{
+  "inspected_at_utc": "2026-11-19T17:25:49Z",
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_colonial_paraguay_spatial.png",
+      "approved": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected equal-area vector map of the four Colonial Paraguay zones (Asuncion core, Guaira-Villarrica, Jesuit Reducciones and Gran Chaco Boreal; n=220 settlements, 415,3k km2) with crisp callouts for Asuncion, Villarrica, Pilar, San Ignacio, Santiago, Encarnacion (Itapua) and Mcal. Estigarribia."
+    },
+    {
+      "file": "fig2_colonial_paraguay_trajectory.png",
+      "approved": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A showing post-1537AD decline, mid-18th-century Jesuit reduccion peak (~177k), post-1767 expulsion dip and 1811AD recovery to 193k, paired with Panel B ranking 10 deduplicated colonial towns led by Asuncion (13,8k), San Ignacio (6,8k), Pilar (6,4k) and Villarrica (6,2k)."
+    }
+  ]
+}

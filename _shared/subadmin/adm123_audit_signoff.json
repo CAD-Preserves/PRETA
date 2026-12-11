@@ -1,0 +1,247 @@
+{
+  "approved_at": "2026-12-07T04:09:06.546Z",
+  "auditor_conv_id": "d9b11d7c-490f-49cf-b9e5-6cc646913f87",
+  "auditor_role": "viscount_adm123_auditor",
+  "layers_verified": [
+    {
+      "adm_level": 1,
+      "layer_id": "BRA_CAPITANIAS_1534",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/overlay_checks/PRETA_trace_1600.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/overlay_checks/calib_1534.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm1/qa_adm1_1600.png"
+      ],
+      "recorded_at": "2026-12-07T02:14:56.797Z",
+      "source": "Cintra (2013) Capitanias Hereditarias 1534 georeferenced plate trace + IBGE/HGIS",
+      "tier": "raster_traced"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "BRA_HIST_STATES_ADM1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm1/PRETA_adm1_1872.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm1/PRETA_adm1_1900.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm1/PRETA_adm1_1950.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm1/PRETA_adm1_2024.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm1/qa_adm1_1900.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm1/qa_adm1_2024.png"
+      ],
+      "recorded_at": "2026-12-07T02:14:57.338Z",
+      "source": "IBGE Evolucao da Divisao Territorial do Brasil (geobr/IBGE States 1822-2022) + IBGE Censos Demograficos",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "HGIS_COLONIAL_PARTIDOS_ADM2",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm2/PRETA_adm2_1700.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm2/PRETA_adm2_1800.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm2/qa_adm2_1600.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm2/qa_adm2_1700.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm2/qa_adm2_1800.png"
+      ],
+      "recorded_at": "2026-12-07T02:14:57.708Z",
+      "source": "HGIS de las Indias Corregimientos & Partidos (1565-1825)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "BRA_GEOBR_MUNICIPIOS_ADM2",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm2/PRETA_adm2_1900.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm2/PRETA_adm2_1920.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm2/PRETA_adm2_1950.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm2/PRETA_adm2_1980.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm2/qa_adm2_1900.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm2/qa_adm2_1950.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm2/qa_adm2_1980.png"
+      ],
+      "recorded_at": "2026-12-07T02:14:57.883Z",
+      "source": "IPEA geobr / IBGE Evolucao da Divisao Territorial do Brasil (1872-1991) + IPEAData POPTOT",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "PRETA_MODERN_ADM2",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm2/PRETA_adm2_2000.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm2/PRETA_adm2_2024.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm2/qa_adm2_2000.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm2/qa_adm2_2024.png"
+      ],
+      "recorded_at": "2026-12-07T02:14:58.030Z",
+      "source": "IBGE Municipios (1997-2026); INE Bolivia Provincias (1938+); DGEEC/INE Paraguay Distritos (1992+); INEI Peru Provincias (1980+); BoS/ABS/INSEE Guianas",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "BRA_IBGE_DISTRITOS_ADM3",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm3/PRETA_adm3_2024.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm3/qa_adm3_2010.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm3/qa_adm3_2024.png"
+      ],
+      "recorded_at": "2026-12-07T02:14:58.167Z",
+      "source": "IBGE Malha de Distritos (Censo Demografico 2010/2022) & IBGE SIDRA Tabela 202/4714 (10698 Distritos)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "BRA_COLONIAL_1750",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/overlay_checks/PRETA_trace_1750.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/overlay_checks/calib_1750.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm1/PRETA_adm1_1750.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm1/qa_adm1_1750.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm1/PRETA_adm1_1700.png"
+      ],
+      "recorded_at": "2026-12-07T03:53:32.430Z",
+      "source": "Brasil Colonial 1750 georeferenced plate trace + IBGE Evolucao da Divisao Territorial do Brasil",
+      "tier": "raster_traced"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "INCA_AND_INDIAS_ADM1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm1/PRETA_adm1_1500.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm1/qa_adm1_1500.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm1/PRETA_adm1_1800.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm1/qa_adm1_1800.png"
+      ],
+      "recorded_at": "2026-12-07T03:53:32.530Z",
+      "source": "HGIS de las Indias (Stangl 2019-2023) Audiencias & Gobernaciones; Inca Huamanis (Andean HGIS)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "PRETA_NEIGHBORS_ADM1",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm1/PRETA_adm1_1920.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm1/qa_adm1_1920.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm1/PRETA_adm1_1980.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm1/qa_adm1_1980.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm1/PRETA_adm1_2000.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm1/PRETA_adm1_2024.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm1/qa_adm1_2024.png"
+      ],
+      "recorded_at": "2026-12-07T03:53:32.633Z",
+      "source": "OHM Historical Departments (Bolivia/Paraguay/Guianas); Suriname Historical Ordinance & ABS; DGEEC/INE/BoS/INSEE/INEI ADM1",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "LOWLAND_BOL_PER_GUY_ADM3",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm3/PRETA_adm3_2000.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm3/PRETA_adm3_2024.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm3/qa_adm3_1992.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm3/qa_adm3_2000.png",
+        "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm3/qa_adm3_2024.png"
+      ],
+      "recorded_at": "2026-12-07T03:53:32.732Z",
+      "source": "INE Bolivia Municipios & TIOC (Charagua/Gutierrez); INEI/GADM Peru Amazonian Distritos (1993+); BoS/HDX/GADM Guyana NDCs (1992+)",
+      "tier": "hgis_vector"
+    }
+  ],
+  "protocol_version": "9.0_adm123_swarm",
+  "region": "PRETA",
+  "round": 2,
+  "status": "APPROVED",
+  "summary_notes": [
+    {
+      "note": "Round 2 APPROVED: All 10 layers (ADM1/ADM2/ADM3) passed visual inspection, historical attestation checks, and automated audits (E_audit_and_spotcheck, audit_areal_masks, G_audit_adm_comprehensiveness) with zero errors and zero sharp cutoffs."
+    }
+  ],
+  "verified_by_separate_auditor": true,
+  "visual_audits": [
+    {
+      "audited_at": "2026-12-07T02:23:57.659Z",
+      "auditor_id": "d9b11d7c-490f-49cf-b9e5-6cc646913f87",
+      "layer_id": "BRA_CAPITANIAS_1534",
+      "notes": "Observed 22 traced 1534 capitanias in PRETA_trace_1600.png (RMS 1.31px, IoU 97.9% in calib_1534.png) and 18 rasterized units in qa_adm1_1600.png with clean coastal alignment and no banned sources.",
+      "png": "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/overlay_checks/PRETA_trace_1600.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:24:52.138Z",
+      "auditor_id": "d9b11d7c-490f-49cf-b9e5-6cc646913f87",
+      "layer_id": "BRA_HIST_STATES_ADM1",
+      "notes": "Observed Brazilian state evolution in PRETA_adm1_1872.png, 1900.png, 1950.png, 2024.png and qa_adm1_1900.png/2024.png accurately reflecting pre-1903 Acre, 1943 territories, MS 1979, and TO/RR/AP 1988 with realistic IBGE populations.",
+      "png": "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm1/PRETA_adm1_1900.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:25:01.145Z",
+      "auditor_id": "d9b11d7c-490f-49cf-b9e5-6cc646913f87",
+      "layer_id": "HGIS_COLONIAL_PARTIDOS_ADM2",
+      "notes": "Observed 15-58 Werner Stangl HGIS de las Indias Corregimientos and Partidos in PRETA_adm2_1700.png, 1800.png, qa_adm2_1600.png, 1700.png, 1800.png with clean boundaries and unadministered frontiers omitted.",
+      "png": "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm2/PRETA_adm2_1800.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:25:09.763Z",
+      "auditor_id": "d9b11d7c-490f-49cf-b9e5-6cc646913f87",
+      "layer_id": "BRA_GEOBR_MUNICIPIOS_ADM2",
+      "notes": "Observed IBGE/IPEA geobr municipios in PRETA_adm2_1900.png, 1920.png, 1950.png, 1980.png and qa_adm2_1900.png/1950.png/1980.png (1120 to 4098 units), pre-1903 Acre excluded in 1900 and near-100% census enumeration.",
+      "png": "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm2/PRETA_adm2_1950.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T02:25:27.262Z",
+      "auditor_id": "d9b11d7c-490f-49cf-b9e5-6cc646913f87",
+      "layer_id": "BRA_IBGE_DISTRITOS_ADM3",
+      "notes": "Observed 10698 IBGE Distritos across Brazil in PRETA_adm3_2024.png, qa_adm3_2010.png, and qa_adm3_2024.png with clean coastal-to-interior density gradients and zero banned sources.",
+      "png": "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm3/qa_adm3_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T03:57:11.259Z",
+      "auditor_id": "d9b11d7c-490f-49cf-b9e5-6cc646913f87",
+      "layer_id": "BRA_COLONIAL_1750",
+      "notes": "Round 2 verified: PRETA_adm1_1750.png, qa_adm1_1750.png, and subadmin_adm1_meta_1750.json now restore all Treaty of Madrid interior captaincies (Grao-Para 32411px, Mato Grosso 15413px, Goias 9025px, Rio Grande do Sul 2347px) and unify colonial Suriname as PRETA::SUR_COLONY_suriname.",
+      "png": "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm1/qa_adm1_1750.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T03:57:19.544Z",
+      "auditor_id": "d9b11d7c-490f-49cf-b9e5-6cc646913f87",
+      "layer_id": "INCA_AND_INDIAS_ADM1",
+      "notes": "Round 2 verified: PRETA_adm1_1800.png and qa_adm1_1800.png confirm the central Brazil oval void is completely healed across Grao-Para, Sao Jose do Rio Negro, Mato Grosso, Goias, and Bahia, and Suriname is unified as Colony of Suriname (74k).",
+      "png": "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm1/PRETA_adm1_1800.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T03:57:27.962Z",
+      "auditor_id": "d9b11d7c-490f-49cf-b9e5-6cc646913f87",
+      "layer_id": "PRETA_NEIGHBORS_ADM1",
+      "notes": "Round 2 verified: SUR_ADM1_para collision resolved (12027 in 1980, 28761 in 2024 ABS Suriname; yellow density spike gone in qa_adm1_1980/2024.png); Paramaribo preserved (3px city-state); 1920 Paraguay Chaco unified pre-1938; SUR_HIST_* 1851-1985.",
+      "png": "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm1/qa_adm1_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T03:57:36.815Z",
+      "auditor_id": "d9b11d7c-490f-49cf-b9e5-6cc646913f87",
+      "layer_id": "LOWLAND_BOL_PER_GUY_ADM3",
+      "notes": "Round 2 verified: qa_adm3_2000.png, PRETA_adm3_2000.png, qa_adm3_2024.png, and subadmin_adm3_meta_2000.json confirm Charagua (23822.07) and Gutierrez (11316.2) are enumerated (432/438 in 2000, 11128/11136 in 2024) along with Peru 2000 Uchiza/Irazola/Padre Abad.",
+      "png": "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm3/qa_adm3_2000.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T03:57:45.837Z",
+      "auditor_id": "d9b11d7c-490f-49cf-b9e5-6cc646913f87",
+      "layer_id": "PRETA_MODERN_ADM2",
+      "notes": "Round 2 verified: PRETA_adm2_2000.png, PRETA_adm2_2024.png, and qa_adm2_2024.png show 5870/5874 rasterized units enumerated in 2024 (pop 215.8M) with Cuyuni corrected to 3k and coherent densities across all PRETA states.",
+      "png": "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm2/PRETA_adm2_2024.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T03:58:31.043Z",
+      "auditor_id": "d9b11d7c-490f-49cf-b9e5-6cc646913f87",
+      "layer_id": "PRETA_NEIGHBORS_ADM1",
+      "notes": "Round 2 verified: PRETA_adm1_2000.png now displays Para District at 17k (instead of Brazil Para 6.2M), Paramaribo is preserved, and historical Suriname/Paraguay boundaries are clean across 1872-2024.",
+      "png": "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/adm1/PRETA_adm1_2000.png",
+      "status": "PASS"
+    }
+  ],
+  "worker_conv_id": "0bc079fe-4a67-4a67-8cd8-62b85bf81120"
+}

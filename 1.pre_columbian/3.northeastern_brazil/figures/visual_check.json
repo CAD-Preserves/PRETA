@@ -1,0 +1,22 @@
+{
+  "inspected_at_utc": "2026-11-19T17:25:49Z",
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_northeastern_brazil_spatial.png",
+      "approved": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected equal-area vector map of the five Pre-Columbian North-Eastern Brazil basins (n=818 settlements, 1,88M km2) showing dense Atlantic Tupi littoral and Sao Francisco Valley clustering with crisp callouts for Sao Luis, Natal, Baia da Traicao, Olinda, Maceio, Salvador and Ilheus."
+    },
+    {
+      "file": "fig2_northeastern_brazil_trajectory.png",
+      "approved": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A tracing Pre-Columbian Northeast growth from 10000BC to 940k at 1500AD with uncertainty shading and Panel B showing top 10 settlements led by Sao Luis (4,8k), Salvador (4,2k), Olinda (3,8k) and Baia da Traicao (2,9k) with clean horizontal bars and headroom."
+    }
+  ]
+}

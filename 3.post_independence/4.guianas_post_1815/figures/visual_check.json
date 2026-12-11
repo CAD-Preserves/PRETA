@@ -1,0 +1,22 @@
+{
+  "inspected_at_utc": "2026-11-19T17:25:49Z",
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_guianas_post_1815_spatial.png",
+      "approved": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected equal-area vector map of all 21 post-independence Guiana admin-1 divisions (10 Guyanese regions, 10 Surinamese districts and French Guiana; n=466 settlements, 453,9k km2) with full unclipped callouts for Georgetown, New Amsterdam, Linden, Paramaribo, Saint-Laurent-du-Maroni, Kourou and Cayenne."
+    },
+    {
+      "file": "fig2_guianas_post_1815_trajectory.png",
+      "approved": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A displaying the smoothly harmonised pan-Guiana population trajectory rising monotonically from 230,9k in 1815AD to 1,73M in 2026AD with zero inter-census sawtooth, alongside Panel B ranking 10 deduplicated urban centres led by Georgetown (327,3k), Paramaribo (237,8k), Cayenne (79,9k) and Saint-Laurent-du-Maroni (59,6k)."
+    }
+  ]
+}

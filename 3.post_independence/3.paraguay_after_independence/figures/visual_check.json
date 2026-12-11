@@ -1,0 +1,22 @@
+{
+  "inspected_at_utc": "2026-11-19T17:25:49Z",
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_paraguay_after_independence_spatial.png",
+      "approved": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected equal-area vector map of all 18 Paraguayan administrative divisions (17 departments plus Asuncion capital district; n=260 settlements, 415,3k km2) with crisp callouts for Pedro Juan Caballero, Asuncion, Coronel Oviedo, Caaguazu, Ciudad del Este and Encarnacion."
+    },
+    {
+      "file": "fig2_paraguay_after_independence_trajectory.png",
+      "approved": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A clearly illustrating the catastrophic 1864-1870 War of the Triple Alliance collapse (500k to 221k) followed by twentieth-century expansion to 6,28M in 2026AD, paired with Panel B led by Asuncion (1,47M), Ciudad del Este (327k), San Lorenzo (291,6k) and Luque (264,2k)."
+    }
+  ]
+}

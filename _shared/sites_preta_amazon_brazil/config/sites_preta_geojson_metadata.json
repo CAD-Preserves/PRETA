@@ -1,0 +1,102 @@
+{
+  "domain": "sites_preta_amazon_brazil",
+  "sources": [
+    "IPHAN_SICG_Brazil",
+    "Walker_2023_Amazonia_ADE_Earthworks",
+    "Peripato_2023_Science_Earthworks",
+    "deSouza_rxpand_Radiocarbon",
+    "Sales_2021_Andean_Amazon_C14",
+    "DOPAMICS_2023_FrenchGuiana_ADE",
+    "SVEA_c14bazAAR_SouthAmerica",
+    "Canonical_ADE_Literature_Atlas",
+    "Peru_SIGDA_PreHispanic_Monuments",
+    "Peru_SIGDA_Qhapaq_Nan",
+    "Colombia_ICANH_Official_Sites",
+    "p3k14c_AndesC14_SouthAmerica",
+    "Wikidata_Andean_Monuments",
+    "Published_Central_Andean_Altiplano_Atlas",
+    "XRONOS_Capriles_Bolivia_and_Peru_C14",
+    "OSM_and_Wikidata_Bolivia_Titicaca_Arch",
+    "PRETA_Bolivian_Highlands_Survey_Gazetteer"
+  ],
+  "source_record_counts": {
+    "IPHAN_SICG_Brazil": 21494,
+    "Walker_2023_Amazonia_ADE_Earthworks": 2081,
+    "Peripato_2023_Science_Earthworks": 157,
+    "deSouza_rxpand_Radiocarbon": 2780,
+    "Sales_2021_Andean_Amazon_C14": 56,
+    "DOPAMICS_2023_FrenchGuiana_ADE": 80,
+    "SVEA_c14bazAAR_SouthAmerica": 7153,
+    "Canonical_ADE_Literature_Atlas": 84,
+    "Peru_SIGDA_PreHispanic_Monuments": 14312,
+    "Peru_SIGDA_Qhapaq_Nan": 2711,
+    "Colombia_ICANH_Official_Sites": 5542,
+    "p3k14c_AndesC14_SouthAmerica": 4680,
+    "Wikidata_Andean_Monuments": 534,
+    "Published_Central_Andean_Altiplano_Atlas": 108,
+    "XRONOS_Capriles_Bolivia_and_Peru_C14": 2197,
+    "OSM_and_Wikidata_Bolivia_Titicaca_Arch": 419,
+    "PRETA_Bolivian_Highlands_Survey_Gazetteer": 0
+  },
+  "total_raw_composite_records": 64388,
+  "total_terra_preta_ade_records": 1323,
+  "domestic_catchments": 4744,
+  "active_domestic_catchments": 4302,
+  "adm2_coverage_ratio": 0.9068,
+  "period_geojsons": [
+    {
+      "key": "01_palaeoindian_early_holocene",
+      "geojson": "01_palaeoindian_early_holocene.geojson",
+      "total_sites_count": 3443,
+      "catchments": 5056
+    },
+    {
+      "key": "02_middle_holocene_archaic_sambaqui",
+      "geojson": "02_middle_holocene_archaic_sambaqui.geojson",
+      "total_sites_count": 8303,
+      "catchments": 5056
+    },
+    {
+      "key": "03_late_archaic_early_formative",
+      "geojson": "03_late_archaic_early_formative.geojson",
+      "total_sites_count": 11914,
+      "catchments": 5056
+    },
+    {
+      "key": "04_formative_early_ade",
+      "geojson": "04_formative_early_ade.geojson",
+      "total_sites_count": 19188,
+      "catchments": 5056
+    },
+    {
+      "key": "05_classic_amazonian_ade_expansion",
+      "geojson": "05_classic_amazonian_ade_expansion.geojson",
+      "total_sites_count": 27843,
+      "catchments": 5056
+    },
+    {
+      "key": "06_polychrome_mound_chiefdoms",
+      "geojson": "06_polychrome_mound_chiefdoms.geojson",
+      "total_sites_count": 40110,
+      "catchments": 5056
+    },
+    {
+      "key": "07_late_precolumbian_chiefdoms",
+      "geojson": "07_late_precolumbian_chiefdoms.geojson",
+      "total_sites_count": 44812,
+      "catchments": 5056
+    },
+    {
+      "key": "08_contact_horizon",
+      "geojson": "08_contact_horizon.geojson",
+      "total_sites_count": 41242,
+      "catchments": 5056
+    },
+    {
+      "key": "09_terra_preta_ade_anthrosol",
+      "geojson": "09_terra_preta_ade_anthrosol.geojson",
+      "total_sites_count": 16760,
+      "catchments": 5056
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "inspected_at_utc": "2026-11-19T17:25:49Z",
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_eastern_amazon_basin_spatial.png",
+      "approved": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected equal-area vector map of the six Eastern Amazon hydrological sub-regions (n=563 settlements, 2,69M km2) with crisp callouts for Camutins, Gurupa (Mariocay), Obidos (Konduri), Parintins, Santarem (Aldeia), Itacoatiara and Kuhikugu (X11), cleanly placed inside panel bounds above the 3-column bottom legend."
+    },
+    {
+      "file": "fig2_eastern_amazon_basin_trajectory.png",
+      "approved": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A showing Holocene expansion to 1,56M in 1500AD with smooth uncertainty ribbon and Panel B displaying top 10 deduplicated sites led by Santarem (Aldeia) at 12k, Camutins at 5,5k, Porto de Santarem at 4,5k and Kuhikugu (X11) at 4,2k with crisp semantic numerals."
+    }
+  ]
+}

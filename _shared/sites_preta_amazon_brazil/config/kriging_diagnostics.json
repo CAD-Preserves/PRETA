@@ -1,0 +1,624 @@
+{
+  "active_domestic_catchments": 4278,
+  "adm2_coverage_ratio": 0.9018,
+  "domestic_catchments": 4744,
+  "domestic_site_count_unique_sum": 213613.87900000063,
+  "generated_at_gmt0": "2026-12-07T23:40:02.386Z",
+  "kriged_raster_stats": {
+    "01_palaeoindian_early_holocene": {
+      "active_cells": 130721,
+      "filename": "01_palaeoindian_early_holocene.png",
+      "max_value": 0.092004,
+      "mean_value": 0.026337,
+      "p50_value": 0.024808,
+      "p90_value": 0.037871,
+      "p99_value": 0.054934,
+      "valid_mask_cells": 142662
+    },
+    "02_middle_holocene_archaic_sambaqui": {
+      "active_cells": 129101,
+      "filename": "02_middle_holocene_archaic_sambaqui.png",
+      "max_value": 0.24632,
+      "mean_value": 0.064318,
+      "p50_value": 0.059468,
+      "p90_value": 0.091941,
+      "p99_value": 0.137563,
+      "valid_mask_cells": 142662
+    },
+    "03_late_archaic_early_formative": {
+      "active_cells": 128856,
+      "filename": "03_late_archaic_early_formative.png",
+      "max_value": 2.23494,
+      "mean_value": 0.092456,
+      "p50_value": 0.080457,
+      "p90_value": 0.157012,
+      "p99_value": 0.269998,
+      "valid_mask_cells": 142662
+    },
+    "04_formative_early_ade": {
+      "active_cells": 129666,
+      "filename": "04_formative_early_ade.png",
+      "max_value": 5.017295,
+      "mean_value": 0.147983,
+      "p50_value": 0.117732,
+      "p90_value": 0.282056,
+      "p99_value": 0.559902,
+      "valid_mask_cells": 142662
+    },
+    "05_classic_amazonian_ade_expansion": {
+      "active_cells": 130689,
+      "filename": "05_classic_amazonian_ade_expansion.png",
+      "max_value": 8.192069,
+      "mean_value": 0.213047,
+      "p50_value": 0.159333,
+      "p90_value": 0.431826,
+      "p99_value": 0.950573,
+      "valid_mask_cells": 142662
+    },
+    "06_polychrome_mound_chiefdoms": {
+      "active_cells": 130585,
+      "filename": "06_polychrome_mound_chiefdoms.png",
+      "max_value": 22.247833,
+      "mean_value": 0.307155,
+      "p50_value": 0.222086,
+      "p90_value": 0.630282,
+      "p99_value": 1.487277,
+      "valid_mask_cells": 142662
+    },
+    "07_late_precolumbian_chiefdoms": {
+      "active_cells": 130259,
+      "filename": "07_late_precolumbian_chiefdoms.png",
+      "max_value": 20.464279,
+      "mean_value": 0.34402,
+      "p50_value": 0.24231,
+      "p90_value": 0.725053,
+      "p99_value": 1.71404,
+      "valid_mask_cells": 142662
+    },
+    "08_contact_horizon": {
+      "active_cells": 130347,
+      "filename": "08_contact_horizon.png",
+      "max_value": 26.986773,
+      "mean_value": 0.316399,
+      "p50_value": 0.210054,
+      "p90_value": 0.680308,
+      "p99_value": 1.720559,
+      "valid_mask_cells": 142662
+    },
+    "09_terra_preta_ade_anthrosol": {
+      "active_cells": 78279,
+      "filename": "09_terra_preta_ade_anthrosol.png",
+      "max_value": 16.4863,
+      "mean_value": 0.214101,
+      "p50_value": 0.123919,
+      "p90_value": 0.509216,
+      "p99_value": 1.273626,
+      "valid_mask_cells": 142662
+    }
+  },
+  "median_voronoi_radius_km": 28.05,
+  "p90_voronoi_radius_km": 32.23,
+  "raw_tau1_dimensionless": 2.1317,
+  "residual_kriging_wls_betas": {
+    "01_palaeoindian_early_holocene": {
+      "beta_0_hab": 0.2604,
+      "beta_1_nat": 0.0367,
+      "beta_2_eco": 0.0433,
+      "beta_3_fluvial": 0.1007,
+      "beta_4_coastal": 0.1106
+    },
+    "02_middle_holocene_archaic_sambaqui": {
+      "beta_0_hab": 0.2057,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.0169,
+      "beta_3_fluvial": 0.0863,
+      "beta_4_coastal": 0.1077
+    },
+    "03_late_archaic_early_formative": {
+      "beta_0_hab": 0.1333,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.0677,
+      "beta_4_coastal": 0.1033
+    },
+    "04_formative_early_ade": {
+      "beta_0_hab": 0.1212,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.0648,
+      "beta_4_coastal": 0.102
+    },
+    "05_classic_amazonian_ade_expansion": {
+      "beta_0_hab": 0.0979,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.0581,
+      "beta_4_coastal": 0.0999
+    },
+    "06_polychrome_mound_chiefdoms": {
+      "beta_0_hab": 0.081,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.0521,
+      "beta_4_coastal": 0.0982
+    },
+    "07_late_precolumbian_chiefdoms": {
+      "beta_0_hab": 0.0637,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.0465,
+      "beta_4_coastal": 0.0961
+    },
+    "08_contact_horizon": {
+      "beta_0_hab": 0.0477,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.0419,
+      "beta_4_coastal": 0.0941
+    },
+    "09_terra_preta_ade_anthrosol": {
+      "beta_0_hab": 0.0386,
+      "beta_1_nat": 0.01,
+      "beta_2_eco": 0.01,
+      "beta_3_fluvial": 0.0479,
+      "beta_4_coastal": 0.0957
+    }
+  },
+  "tau1_dimensionless": 1.35,
+  "tau2_dimensionless": 2.9025,
+  "urban_mask_applied": true,
+  "urban_mask_buffer_radius": 2,
+  "valid_cells": 142662,
+  "variogram_models": {
+    "01_palaeoindian_early_holocene": {
+      "c0_nugget": 0.000008,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 46.38,
+      "empirical_gammas": [
+        0.000023,
+        0.000023,
+        0.000057,
+        0.000066,
+        0.000078,
+        0.000092,
+        0.0001,
+        0.000108,
+        0.000113
+      ],
+      "empirical_u_lags": [
+        0.7015,
+        1.315,
+        1.8048,
+        2.5207,
+        3.5658,
+        4.8848,
+        6.7507,
+        9.3719,
+        12.7282
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.6539,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.2604,
+        "beta_1_nat": 0.0367,
+        "beta_2_eco": 0.0433,
+        "beta_3_fluvial": 0.1007,
+        "beta_4_coastal": 0.1106
+      },
+      "residual_r2": 0.9991,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "02_middle_holocene_archaic_sambaqui": {
+      "c0_nugget": 0.000015,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 44.5,
+      "empirical_gammas": [
+        0.000069,
+        0.000069,
+        0.000109,
+        0.00013,
+        0.000155,
+        0.000179,
+        0.000196,
+        0.000214,
+        0.000226
+      ],
+      "empirical_u_lags": [
+        0.7015,
+        1.315,
+        1.8048,
+        2.5207,
+        3.5658,
+        4.8848,
+        6.7507,
+        9.3719,
+        12.7282
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.5867,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.2057,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.0169,
+        "beta_3_fluvial": 0.0863,
+        "beta_4_coastal": 0.1077
+      },
+      "residual_r2": 0.999,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "03_late_archaic_early_formative": {
+      "c0_nugget": 0.000101,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 54.9,
+      "empirical_gammas": [
+        0.000129,
+        0.000129,
+        0.000142,
+        0.000173,
+        0.000215,
+        0.000243,
+        0.00027,
+        0.000295,
+        0.000311
+      ],
+      "empirical_u_lags": [
+        0.7015,
+        1.315,
+        1.8048,
+        2.5207,
+        3.5658,
+        4.8848,
+        6.7507,
+        9.3719,
+        12.7282
+      ],
+      "eta_nugget_ratio": 0.2454,
+      "nugget_to_sill_ratio": 0.1971,
+      "raw_nugget_to_sill_ratio": 0.1971,
+      "raw_tau1_dimensionless": 1.9573,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.1333,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.0677,
+        "beta_4_coastal": 0.1033
+      },
+      "residual_r2": 0.972,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "04_formative_early_ade": {
+      "c0_nugget": 0.000163,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 83.36,
+      "empirical_gammas": [
+        0.000239,
+        0.000239,
+        0.000219,
+        0.000262,
+        0.000336,
+        0.000385,
+        0.000433,
+        0.000483,
+        0.000517
+      ],
+      "empirical_u_lags": [
+        0.7015,
+        1.315,
+        1.8048,
+        2.5207,
+        3.5658,
+        4.8848,
+        6.7507,
+        9.3719,
+        12.7282
+      ],
+      "eta_nugget_ratio": 0.2821,
+      "nugget_to_sill_ratio": 0.22,
+      "raw_nugget_to_sill_ratio": 0.5131,
+      "raw_tau1_dimensionless": 2.9722,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.1212,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.0648,
+        "beta_4_coastal": 0.102
+      },
+      "residual_r2": 0.9638,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "05_classic_amazonian_ade_expansion": {
+      "c0_nugget": 0.000255,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 96.45,
+      "empirical_gammas": [
+        0.000413,
+        0.000413,
+        0.00034,
+        0.000404,
+        0.000523,
+        0.000598,
+        0.000674,
+        0.000759,
+        0.000822
+      ],
+      "empirical_u_lags": [
+        0.7015,
+        1.315,
+        1.8048,
+        2.5207,
+        3.5658,
+        4.8848,
+        6.7507,
+        9.3719,
+        12.7282
+      ],
+      "eta_nugget_ratio": 0.2821,
+      "nugget_to_sill_ratio": 0.22,
+      "raw_nugget_to_sill_ratio": 0.6896,
+      "raw_tau1_dimensionless": 3.439,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.0979,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.0581,
+        "beta_4_coastal": 0.0999
+      },
+      "residual_r2": 0.9646,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "06_polychrome_mound_chiefdoms": {
+      "c0_nugget": 0.000356,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 98.21,
+      "empirical_gammas": [
+        0.000595,
+        0.000595,
+        0.000473,
+        0.00058,
+        0.000733,
+        0.000842,
+        0.000956,
+        0.001073,
+        0.001168
+      ],
+      "empirical_u_lags": [
+        0.7015,
+        1.315,
+        1.8048,
+        2.5207,
+        3.5658,
+        4.8848,
+        6.7507,
+        9.3719,
+        12.7282
+      ],
+      "eta_nugget_ratio": 0.2821,
+      "nugget_to_sill_ratio": 0.22,
+      "raw_nugget_to_sill_ratio": 0.705,
+      "raw_tau1_dimensionless": 3.5018,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.081,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.0521,
+        "beta_4_coastal": 0.0982
+      },
+      "residual_r2": 0.9647,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "07_late_precolumbian_chiefdoms": {
+      "c0_nugget": 0.000406,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 99.2,
+      "empirical_gammas": [
+        0.000701,
+        0.000701,
+        0.000555,
+        0.000665,
+        0.000842,
+        0.00096,
+        0.001091,
+        0.001221,
+        0.001324
+      ],
+      "empirical_u_lags": [
+        0.7015,
+        1.315,
+        1.8048,
+        2.5207,
+        3.5658,
+        4.8848,
+        6.7507,
+        9.3719,
+        12.7282
+      ],
+      "eta_nugget_ratio": 0.2821,
+      "nugget_to_sill_ratio": 0.22,
+      "raw_nugget_to_sill_ratio": 0.7274,
+      "raw_tau1_dimensionless": 3.5372,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.0637,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.0465,
+        "beta_4_coastal": 0.0961
+      },
+      "residual_r2": 0.9646,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "08_contact_horizon": {
+      "c0_nugget": 0.000378,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 98.95,
+      "empirical_gammas": [
+        0.000658,
+        0.000658,
+        0.000512,
+        0.000618,
+        0.000787,
+        0.000895,
+        0.001007,
+        0.001128,
+        0.001223
+      ],
+      "empirical_u_lags": [
+        0.7015,
+        1.315,
+        1.8048,
+        2.5207,
+        3.5658,
+        4.8848,
+        6.7507,
+        9.3719,
+        12.7282
+      ],
+      "eta_nugget_ratio": 0.2821,
+      "nugget_to_sill_ratio": 0.22,
+      "raw_nugget_to_sill_ratio": 0.734,
+      "raw_tau1_dimensionless": 3.5282,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.0477,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.0419,
+        "beta_4_coastal": 0.0941
+      },
+      "residual_r2": 0.9646,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    },
+    "09_terra_preta_ade_anthrosol": {
+      "c0_nugget": 0.000058,
+      "c1_weight": 0.8,
+      "c2_weight": 0.2,
+      "effective_short_range_km": 45.6,
+      "empirical_gammas": [
+        0.000199,
+        0.000199,
+        0.000466,
+        0.000576,
+        0.000639,
+        0.000709,
+        0.000793,
+        0.000849,
+        0.000932
+      ],
+      "empirical_u_lags": [
+        0.7015,
+        1.315,
+        1.8048,
+        2.5207,
+        3.5658,
+        4.8848,
+        6.7507,
+        9.3719,
+        12.7282
+      ],
+      "eta_nugget_ratio": 0.0417,
+      "nugget_to_sill_ratio": 0.04,
+      "raw_nugget_to_sill_ratio": 0,
+      "raw_tau1_dimensionless": 1.6258,
+      "residual_kriging_wls_betas": {
+        "beta_0_hab": 0.0386,
+        "beta_1_nat": 0.01,
+        "beta_2_eco": 0.01,
+        "beta_3_fluvial": 0.0479,
+        "beta_4_coastal": 0.0957
+      },
+      "residual_r2": 0.9994,
+      "tau1_dimensionless": 1.35,
+      "tau2_dimensionless": 2.9025
+    }
+  },
+  "wls_covariates_active": true,
+  "arch_crowd_share": 0.0148,
+  "arch_regional_share": 0.9852,
+  "jurisdiction_arch_coverage": {
+    "bolivia": {
+      "catchments": 236,
+      "crowd_sites": 143,
+      "primary_sites": 1859,
+      "regional_sites": 1716,
+      "sources": [
+        "XRONOS Capriles Bolivia C14",
+        "p3k14c",
+        "SVEA c14bazAAR",
+        "Published Central Andean Altiplano Atlas",
+        "Walker 2023",
+        "Sales 2021"
+      ],
+      "crowd_share": 0.0769,
+      "regional_share": 0.9231
+    },
+    "brazil": {
+      "catchments": 3676,
+      "crowd_sites": 0,
+      "primary_sites": 29985,
+      "regional_sites": 29985,
+      "sources": [
+        "IPHAN SICG Brazil",
+        "Walker 2023",
+        "Peripato 2023",
+        "de Souza rxpand",
+        "SVEA c14bazAAR",
+        "Canonical ADE Atlas"
+      ],
+      "crowd_share": 0,
+      "regional_share": 1
+    },
+    "guianas": {
+      "catchments": 185,
+      "crowd_sites": 0,
+      "primary_sites": 867,
+      "regional_sites": 867,
+      "sources": [
+        "DOPAMICS French Guiana ADE",
+        "Walker 2023",
+        "SVEA c14bazAAR",
+        "de Souza rxpand"
+      ],
+      "crowd_share": 0,
+      "regional_share": 1
+    },
+    "paraguay": {
+      "catchments": 166,
+      "crowd_sites": 0,
+      "primary_sites": 208,
+      "regional_sites": 208,
+      "sources": [
+        "SVEA c14bazAAR",
+        "de Souza rxpand",
+        "p3k14c",
+        "Hydrological B2 Basin Survey"
+      ],
+      "crowd_share": 0,
+      "regional_share": 1
+    }
+  },
+  "source_provenance_breakdown": {
+    "crowd_records": 953,
+    "crowd_share": 0.0148,
+    "regional_records": 63435,
+    "regional_share": 0.9852,
+    "total_records": 64388
+  }
+}

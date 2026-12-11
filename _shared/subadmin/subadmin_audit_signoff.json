@@ -1,0 +1,191 @@
+{
+  "aligned_plates": [
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.8556,
+      "land_water_iou": 0.9792,
+      "max_jacobian_anisotropy": 1.0453,
+      "overlay_path": "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/overlay_checks/calib_1534.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "capitanias_cintra_1534",
+      "report_path": "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/georef/parsed_plates/capitanias_cintra_1534/warp_report.json",
+      "rms_px": 1.306,
+      "verified_at": "2026-12-02T23:23:25.764Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\PRETA\\_shared\\subadmin_hgis\\parsed\\plates\\capitanias_cintra_1534\\warp_report.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.7169
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.9843,
+      "land_water_iou": 0.9943,
+      "max_jacobian_anisotropy": 0.9635,
+      "overlay_path": "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/overlay_checks/calib_1750.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "brasil_colonial_1750",
+      "report_path": "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/georef/parsed_plates/brasil_colonial_1750/warp_report.json",
+      "rms_px": 0.399,
+      "verified_at": "2026-12-02T23:23:26.029Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\PRETA\\_shared\\subadmin_hgis\\parsed\\plates\\brasil_colonial_1750\\warp_report.json.water_params.json",
+      "worst_tile_median_px": 1.414,
+      "worst_tile_recall_3px": 0.68
+    }
+  ],
+  "approved_at": "2026-12-02T23:27:51.564Z",
+  "auditor_conv_id": "a45402f0-35ec-4a13-8459-09735022480b",
+  "auditor_role": "viscount_subadmin_auditor",
+  "inspected_blind_overlays": [
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/overlay_checks/PRETA_trace_1600_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/overlay_checks/PRETA_trace_1600_zoom_crops.png",
+      "notes": "Tier-3 lossless CUDA Harbinger.Segmentation (hr_scale=5, 2280x1740, simplify_tol_deg=0.0, LOO RMS=1.31px): all 17 Capitanias Hereditarias (Maranhao 1-2, Piaui, Ceara, Rio Grande 1-2, Itamaraca, Pernambuco, Bahia, Ilheus, Porto Seguro, Espirito Santo, Sao Tome, Sao Vicente 1-2, Santo Amaro, Santana) snap cleanly onto straight parallels/meridians and Tordesillas line with Terras nao distribuidas left uid=0.",
+      "plate_id": "capitanias_cintra_1534"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/overlay_checks/PRETA_trace_1750_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/overlay_checks/PRETA_trace_1750_zoom_crops.png",
+      "notes": "Tier-2 SVG extraction from cleaned File:Brazil_in_1750.svg (hr_scale=4, 2376x2200, simplify_tol_deg=0.0, LOO RMS=0.40px, med=0.0px, IoU=0.9943): all 11 Portuguese captaincies match Treaty of Madrid bounds with crisp Rio de Janeiro vs Minas Gerais, Grao-Para -7.0833 deg Javari-Madeira boundary, zero Spanish/Guianas bleed, and Paititi/Chaco preserved as uid=0.",
+      "plate_id": "brasil_colonial_1750"
+    }
+  ],
+  "inspected_overlay_pngs": [
+    {
+      "file": "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/overlay_checks/calib_1534.png",
+      "notes": "Capitanias 1534 calibration passes coastal and graticule alignment (LOO RMS=1.306px, Med=1.0px, IoU=0.9792, Aniso=1.0453) across Northeast and Southeast Brazil."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/overlay_checks/PRETA_trace_1600_blind_blend.png",
+      "notes": "Lossless 5x CUDA Harbinger.Segmentation trace (simplify_tol=0.0, survey_straight_only=true) aligns all 17 Capitanias Hereditarias onto straight parallels/meridians and Tordesillas line."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/overlay_checks/calib_1750.png",
+      "notes": "Colonial Brazil 1750 calibration achieves sub-pixel accuracy (LOO RMS=0.399px, Med=0.0px, IoU=0.9943, Aniso=0.9635) along Atlantic coast and Amazon/Guiana headlands."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/overlay_checks/PRETA_trace_1750_blind_blend.png",
+      "notes": "Tier-2 4x SVG extraction (simplify_tol=0.0, heavy_decimation_count=0) cleanly resolves all 11 captaincies including Rio de Janeiro vs Minas Gerais and Grao-Para Treaty of Madrid bounds with zero Spanish bleed."
+    }
+  ],
+  "inspected_visual_pngs": [
+    {
+      "file": "qa_preta_1500.png",
+      "notes": "PRETA 1500 renders 12 OHM Inca eastern Andean huamanis (Palta, Moyobamba, Chachapoya, Antisuyo, Collahuaya, Cochabamba) with Amazonian lowlands preserved strictly as uid=0."
+    },
+    {
+      "file": "qa_preta_1600.png",
+      "notes": "PRETA 1600 renders 22 units (17 straight-parallel Capitanias Hereditarias from Cintra 2013/Teixeira 1574 plus 5 HGIS Spanish provinces) with Terras nao distribuidas and Amazonia left uid=0."
+    },
+    {
+      "file": "qa_preta_1700.png",
+      "notes": "PRETA 1700 renders 29 units (enum=5, null=24, pop 129,672) spanning Dutch/French Guianas, Misiones, Colonia do Sacramento, and Brazilian captaincies with zero Paititi/Chaco filler."
+    },
+    {
+      "file": "qa_preta_1750.png",
+      "notes": "PRETA 1750 renders 31 units (enum=19, null=12, pop 1,280,303) aligning all 11 Treaty of Madrid Portuguese captaincies (clean Rio vs Minas Gerais and Grao-Para) alongside HGIS Spanish provinces."
+    },
+    {
+      "file": "qa_preta_1800.png",
+      "notes": "PRETA 1800 renders 35 fully enumerated units (pop 2,836,572) capturing Rio Negro, Grao-Para, Minas Gerais, Bahia, Pernambuco, Guianas, and late-colonial Spanish intendancies with zero interior holes."
+    },
+    {
+      "file": "qa_preta_1820.png",
+      "notes": "PRETA 1820 renders 34 fully enumerated late-colonial/independence provinces (pop 4,563,744) including Cisplatina, Sao Paulo, Minas Gerais, Grao-Para, and Quito/Charcas/Paraguay with crisp borders."
+    },
+    {
+      "file": "qa_preta_1950.png",
+      "notes": "PRETA 1950 renders 61 units (enum=60, pop 54,755,672) from IBGE Evolucao Territorial 1950 federal territories (Amapa, Rio Branco, Guapore) plus Bolivia, Paraguay, Guianas, and Amazonian Peru."
+    },
+    {
+      "file": "qa_preta_2026.png",
+      "notes": "PRETA 2026 renders 74 contemporary units (enum=74, pop 227,054,361) across geoBoundaries/IBGE SIDRA Brazil, Guyana 10 regions, Suriname 10 districts, INSEE French Guiana, Paraguay, Bolivia, and Peru with verified PRETA-QUIPU seam parity."
+    }
+  ],
+  "plate_audits": [
+    {
+      "audited_at": "2026-12-02T23:27:02.838Z",
+      "auditor_id": "a45402f0-35ec-4a13-8459-09735022480b",
+      "blind_overlay": "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/overlay_checks/PRETA_trace_1600_blind_blend.png",
+      "iterations": 1,
+      "notes": "Tier-3 lossless CUDA Harbinger.Segmentation (hr_scale=5, 2280x1740, simplify_tol_deg=0.0, LOO RMS=1.31px): all 17 Capitanias Hereditarias (Maranhao 1-2, Piaui, Ceara, Rio Grande 1-2, Itamaraca, Pernambuco, Bahia, Ilheus, Porto Seguro, Espirito Santo, Sao Tome, Sao Vicente 1-2, Santo Amaro, Santana) snap cleanly onto straight parallels/meridians and Tordesillas line with Terras nao distribuidas left uid=0.",
+      "plate_id": "capitanias_cintra_1534",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/overlay_checks/PRETA_trace_1600_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-02T23:27:09.881Z",
+      "auditor_id": "a45402f0-35ec-4a13-8459-09735022480b",
+      "blind_overlay": "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/overlay_checks/PRETA_trace_1750_blind_blend.png",
+      "iterations": 1,
+      "notes": "Tier-2 SVG extraction from cleaned File:Brazil_in_1750.svg (hr_scale=4, 2376x2200, simplify_tol_deg=0.0, LOO RMS=0.40px, med=0.0px, IoU=0.9943): all 11 Portuguese captaincies match Treaty of Madrid bounds with crisp Rio de Janeiro vs Minas Gerais, Grao-Para -7.0833 deg Javari-Madeira boundary, zero Spanish/Guianas bleed, and Paititi/Chaco preserved as uid=0.",
+      "plate_id": "brasil_colonial_1750",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/qa_visuals/overlay_checks/PRETA_trace_1750_zoom_crops.png"
+    }
+  ],
+  "plate_manifest": "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/plate_manifest.json5",
+  "region": "PRETA",
+  "round": 1,
+  "schema_version": "8.0_harbinger_vlm",
+  "status": "APPROVED",
+  "traced_overlays": [
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\PRETA\\_shared\\subadmin_hgis\\qa_visuals\\overlay_checks\\PRETA_trace_1600_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 5,
+      "native_hr_resolution": [
+        1740,
+        2280
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 6.066,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\PRETA\\_shared\\subadmin_hgis\\qa_visuals\\overlay_checks\\PRETA_trace_1600_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/georef/parsed_plates/capitanias_cintra_1534/trace_1600_report.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 1,
+      "survey_straight_only": true,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-02T23:23:25.901Z",
+      "year": 1600,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\PRETA\\_shared\\subadmin_hgis\\qa_visuals\\overlay_checks\\PRETA_trace_1600_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\PRETA\\_shared\\subadmin_hgis\\qa_visuals\\overlay_checks\\PRETA_trace_1750_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 4,
+      "native_hr_resolution": [
+        2376,
+        2200
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 7.713,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\PRETA\\_shared\\subadmin_hgis\\qa_visuals\\overlay_checks\\PRETA_trace_1750_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/PRETA/_shared/subadmin/georef/parsed_plates/brasil_colonial_1750/trace_1750_report.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-02T23:23:26.176Z",
+      "year": 1750,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\PRETA\\_shared\\subadmin_hgis\\qa_visuals\\overlay_checks\\PRETA_trace_1750_zoom_crops.png"
+    }
+  ],
+  "verified_by_separate_auditor": true,
+  "worker_conv_id": "3cd977a6-02d4-4cd2-aff5-a13143235e87",
+  "worker_role": "viscount_subadmin_worker"
+}

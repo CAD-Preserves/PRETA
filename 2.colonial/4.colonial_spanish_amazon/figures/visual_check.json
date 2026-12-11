@@ -1,0 +1,22 @@
+{
+  "inspected_at_utc": "2026-11-19T17:25:49Z",
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_colonial_spanish_amazon_spatial.png",
+      "approved": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected equal-area vector map of the four Colonial Spanish Amazon mission frontiers (Maynas, Quijos-Canelos, Caqueta-Putumayo and Moxos-Chiquitos-Santa Cruz; n=188 settlements, 1,87M km2) with zero outside-mask points and crisp callouts for Sibundoy, Archidona, Moyobamba, Chachapoyas, Trinidad (Moxos), Santa Cruz de la Sierra and Vallegrande."
+    },
+    {
+      "file": "fig2_colonial_spanish_amazon_trajectory.png",
+      "approved": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A tracking the steepest post-contact demographic decline from 1,32M in 1542AD to 468k in 1780AD and modest recovery to 506k by 1825AD, alongside Panel B led by Santa Cruz de la Sierra (19,6k), Chachapoyas (16,6k), Moyobamba (15,3k) and Vallegrande (5,9k)."
+    }
+  ]
+}

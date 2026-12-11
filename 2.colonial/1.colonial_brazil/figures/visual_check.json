@@ -1,0 +1,22 @@
+{
+  "inspected_at_utc": "2026-11-19T17:25:49Z",
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_colonial_brazil_spatial.png",
+      "approved": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected equal-area vector map of the six Colonial Brazilian captaincy macro-regions (n=189 settlements, 8,54M km2) with crisp callouts for Itambe, Santo Amaro, Caetite, Minas Novas, Serro, Ponte Nova and Rio de Janeiro above the 3-column bottom legend."
+    },
+    {
+      "file": "fig2_colonial_brazil_trajectory.png",
+      "approved": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A capturing the colonial demographic U-curve from 4M in 1500AD down to 1,64M in 1650-1700AD and recovery to 4,55M by 1822AD, paired with Panel B displaying the leading 10 colonial parishes led by Rio de Janeiro (112k), Santo Amaro (77,9k), Serro (74,4k) and Salvador (65k)."
+    }
+  ]
+}

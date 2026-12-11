@@ -1,0 +1,22 @@
+{
+  "inspected_at_utc": "2026-11-19T17:25:49Z",
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_bolivia_after_independence_spatial.png",
+      "approved": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected equal-area vector map of all nine Bolivian departments (n=369 municipalities and towns, 1,12M km2) with full unclipped callouts for La Paz, Cochabamba, Oruro, Santa Cruz de la Sierra, Sucre, Potosi and Tarija above the neat 3-column departmental legend."
+    },
+    {
+      "file": "fig2_bolivia_after_independence_trajectory.png",
+      "approved": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A tracking Bolivia from 1,18M in 1825AD to 11,48M in 2026AD with well-spaced X-axis ticks and Panel B displaying leading cities led by La Paz (2,23M), Santa Cruz de la Sierra (2,15M), Cochabamba (957,1k) and Oruro (299,3k)."
+    }
+  ]
+}

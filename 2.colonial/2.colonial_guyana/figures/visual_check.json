@@ -1,0 +1,22 @@
+{
+  "inspected_at_utc": "2026-11-19T17:25:49Z",
+  "approved": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_colonial_guyana_spatial.png",
+      "approved": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected equal-area vector map of the four Colonial Guiana polities (Essequibo-Demerara, Berbice-Interior, Dutch Suriname & Maroon Polities, French Guiana; n=466 settlements, 453,9k km2) with clean coastal polder clustering and callouts for Georgetown, New Amsterdam, Linden, Paramaribo, Centrum, Kourou and Cayenne."
+    },
+    {
+      "file": "fig2_colonial_guyana_trajectory.png",
+      "approved": true,
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Inspected Panel A tracing the colonial demographic trough from 193k in 1595AD to 122k in 1700AD and plantation-era rebound to 224k in 1815AD, alongside Panel B ranking 10 deduplicated settlements led by Georgetown (45,1k), Paramaribo (19,1k), Linden (10,2k) and Cayenne (8,2k)."
+    }
+  ]
+}
