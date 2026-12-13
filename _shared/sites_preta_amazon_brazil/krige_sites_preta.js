@@ -145,12 +145,19 @@ let { ViscountUrbanMask } = require(path.resolve(__dirname, "../../../../../3.da
      *
      * @returns {Object}
      */
-    static B_generatePopulationRasters (arg0_surface_bundle) {
+    static B_generatePopulationRasters (arg0_surface_bundle, arg1_options) {
+      let options = (arg1_options) ? arg1_options : {};
+      let only_years = (Array.isArray(options.only_years) && options.only_years.length > 0) ?
+        options.only_years.map((y) => parseInt(y, 10)).filter(Number.isFinite) : null;
+      let only_set = only_years ? new Set(only_years) : null;
       let surface = arg0_surface_bundle;
       let rk_cfg = (surface && surface.kriging_bundle && surface.kriging_bundle.config) ? surface.kriging_bundle.config : {};
 
       if (rk_cfg.kriging_config && rk_cfg.kriging_config.residual_kriging_mode === "hu_hyde_residual") {
-        let base_res = ViscountHUResidualKriging.generateAllBenchmarkPopulationRasters(surface, { is_polynesia: false });
+        let base_res = ViscountHUResidualKriging.generateAllBenchmarkPopulationRasters(surface, {
+          is_polynesia: false,
+          ...(only_years ? { only_years: only_years } : {})
+        });
         let tp_fld = (surface && surface.fields) ? surface.fields["09_terra_preta_ade_anthrosol"] : null;
 
         if (surface.kriging_bundle && surface.kriging_bundle.mask_data) {
@@ -174,6 +181,7 @@ let { ViscountUrbanMask } = require(path.resolve(__dirname, "../../../../../3.da
 
           for (let h = 0; h < hyde_years.length; h++) {
             let yr = Number(hyde_years[h]);
+            if (only_set && !only_set.has(yr)) continue;
             let fp = path.join(out_dir, `popc_${yr}.png`);
 
             if (!fs.existsSync(fp)) continue;
@@ -287,7 +295,8 @@ let { ViscountUrbanMask } = require(path.resolve(__dirname, "../../../../../3.da
      *
      * @returns {Object}
      */
-    static run () {
+    static run (arg0_options) {
+      let options = (arg0_options) ? arg0_options : {};
       let t0 = Date.now();
       let domain = ViscountMaternKriging.A_loadDomainConfigAndSites(this.CONFIG_REL, { project_root: this.PROJECT_ROOT });
       let obs = ViscountMaternKriging.B_computeEmpiricalBayesIntensities(domain);
@@ -438,7 +447,7 @@ let { ViscountUrbanMask } = require(path.resolve(__dirname, "../../../../../3.da
         fs.copyFileSync(tp_src, path.join(tp_dir, "09_terra_preta_ade_anthrosol.png"));
         fs.unlinkSync(tp_src);
       }
-      let raster_meta = this.B_generatePopulationRasters(surface);
+      let raster_meta = this.B_generatePopulationRasters(surface, options);
 
       //Return statement
       return {
@@ -451,7 +460,11 @@ let { ViscountUrbanMask } = require(path.resolve(__dirname, "../../../../../3.da
 }
 
 if (require.main === module) {
-  let res = global.PretaKrigingRunner.run();
+  let cli_years_arg = process.argv.find(function (arg0_a) { return arg0_a.startsWith("--years="); });
+  let cli_only_years = cli_years_arg ?
+    cli_years_arg.slice(8).split(",").map(function (arg0_x) { return parseInt(arg0_x.trim(), 10); }).filter(Number.isFinite) :
+    null;
+  let res = global.PretaKrigingRunner.run({ only_years: cli_only_years });
 
   console.log(JSON.stringify({
     elapsed_seconds: res.elapsed_seconds,
